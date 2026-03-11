@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "@vitest/coverage-v8": "4.0.18",
+    "astro": "6.0.2",
+    "typescript": "5.9.3",
+    "vitest": "4.0.18"
+  },
+  "name": "astro-v6-vitest-coverage-repro",
+  "packageManager": "pnpm@10.32.1",
+  "scripts": {
+    "coverage": "vitest run --coverage",
+    "coverage:fixed": "vitest run --coverage --config vitest-fixed.config.ts",
+    "test": "vitest run",
+    "test:fixed": "vitest run --config vitest-fixed.config.ts"
+  },
+  "type": "module"
+}
